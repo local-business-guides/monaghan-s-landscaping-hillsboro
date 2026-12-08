@@ -23,6 +23,9 @@
 - [Landscape architect Hillsboro: Plan Your Outdoor Space](https://local-business-guides.github.io/monaghan-s-landscaping-hillsboro/landscape-architect-hillsboro/): Landscape architect Hillsboro homeowners can consult for a considered yard plan and hardscape ideas. Discuss your property with Monaghan's today.
 - [Landscape designer Hillsboro for Your Outdoor Plans](https://local-business-guides.github.io/monaghan-s-landscaping-hillsboro/landscape-designer-hillsboro/): Landscape designer Hillsboro homeowners can call for thoughtful yard planning, patios, lawns, and drainage. Contact Monaghan's Landscaping for a free estimate
 
+## Newsroom
+- [Hillsboro Residents Can Read, Watch or Hear Monaghan's Portland Landscaping Guide](https://local-business-guides.github.io/monaghan-s-landscaping-hillsboro/news/2026-12-08-hillsboro-residents-can-read-watch-or-hear/): Monaghan's Landscaping has released a Portland landscaping guide, with a YouTube video, podcast episode and SoundCloud audio version. (2026-12-08)
+
 ## Pages
 - [Landscaper Portland in Hillsboro, Oregon](https://local-business-guides.github.io/monaghan-s-landscaping-hillsboro/): Plan a more useful outdoor space with landscaping, hardscaping, and design services in Hillsboro. Call +1503-847-9110.
 - [About Monaghan's Landscaping](https://local-business-guides.github.io/monaghan-s-landscaping-hillsboro/about/): About Monaghan's Landscaping, Hillsboro.
@@ -30,4 +33,5 @@
 
 ## Optional
 - [Sitemap](https://local-business-guides.github.io/monaghan-s-landscaping-hillsboro/sitemap.xml)
+- [News RSS feed](https://local-business-guides.github.io/monaghan-s-landscaping-hillsboro/news/rss.xml)
 - [Main resource site](https://monaghans-hillsboro-landscaping.localwebsites.chatgpt.site)

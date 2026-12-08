@@ -1,3 +1,4 @@
 User-agent: *
 Allow: /
 Sitemap: https://local-business-guides.github.io/monaghan-s-landscaping-hillsboro/sitemap.xml
+Sitemap: https://local-business-guides.github.io/monaghan-s-landscaping-hillsboro/news-sitemap.xml
