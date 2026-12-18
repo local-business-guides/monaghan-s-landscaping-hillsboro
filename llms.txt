@@ -10,7 +10,6 @@
 
 ## Services
 - Landscaper
-- Service establishment
 - Landscape architect
 - Landscape designer
 
